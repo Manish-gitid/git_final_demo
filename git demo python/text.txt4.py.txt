@@ -1,1 +1,3 @@
-print("hello text.txt4")
+developer = 'Devin'
+
+print(type(developer))
